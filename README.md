@@ -1,4 +1,2 @@
 Derek Och
 
-2
-
